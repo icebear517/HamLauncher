@@ -23,14 +23,13 @@
 ## 按鍵功能的實作來源
 
 - F1/F2 的行為是依使用者裝置需求重新實作的 Android AccessibilityService 與 InputMethodService。
-- 本專案沒有複製或嵌入 Key Mapper 的原始碼，也沒有把 Key Mapper 當成 Gradle 依賴；README 中的按鍵對應是行為參考與相容性說明。
+- [KeyMapper](https://github.com/keymapperorg/KeyMapper) 是本專案在硬體按鍵重映射、長按觸發與 AccessibilityService 使用情境上的行為參考。
+- KeyMapper 採 GPL-3.0；本專案沒有複製或嵌入 KeyMapper 的原始碼、圖片或 Gradle 依賴。這裡的按鍵服務是使用 Android 公開 API 自行實作。
 - Bookspad 的畫面重整是依使用者實際操作流程，以開啟／關閉快速設定的方式觸發，並非使用未公開的廠商 SDK。
 
-## 圖示與商標
+## 圖示
 
 - `ic_screen_rotation.xml` 是本專案的向量圖示。
-- 未授權的 momoBOOK Reader 圖示已從公開版本移除；個人版本若要加入，請先確認著作權與再發布權。
-- `Bookspad`、`momoBOOK`、`momoBOOK Reader` 與其他裝置／App 名稱可能是各自權利人的商標；本專案僅為相容性描述，不表示與權利人有合作或授權關係。
 
 ## 再發布檢查清單
 

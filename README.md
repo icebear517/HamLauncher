@@ -15,7 +15,6 @@
 - F1–F4 的短按翻頁與長按全域按鍵處理。
 - 可選的 AccessibilityService，用於跨 App 接收實體按鍵。
 - 內建隱形輸入法服務，協助 Android 12 顯示輸入法選單。
-- 公開版不包含任何未確認授權的 momoBOOK Reader 圖示；個人版本可自行加入裝置圖示。
 
 ## 按鍵行為
 
@@ -59,15 +58,12 @@ adb install -r app/build/outputs/apk/debug/app-debug.apk
 
 - 目前的旋轉數值是針對 Bookspad 的廠商顯示基準，不應直接套用到所有 Android 裝置。
 - F1/F2 的全域功能依賴 AccessibilityService；螢幕關閉、通話中或廠商限制可能讓按鍵事件無法送達。
-- momoBOOK Reader 的圖示替換屬於個人版本客製化，不代表所有 momoBOOK 版本都有相同套件名稱或 App 標籤。
 - 本專案沒有網路權限，也沒有內建帳號、分析或遙測功能；但啟用無障礙服務仍代表使用者授予它接收指定系統事件與執行全域操作的能力。
 - 請只在自己擁有或獲得授權的裝置上使用；解鎖 bootloader、root、修改韌體與繞過裝置限制不在本專案授權範圍內。
 
 ## 參考來源與授權
 
 程式碼與文件來源整理在 [`REFERENCES.md`](REFERENCES.md)。目前版本沿用原始專案的 Apache License 2.0；再發布時請保留 [`LICENSE`](LICENSE)、原作者聲明與修改說明。
-
-公開版本刻意不包含使用者提供的 momoBOOK Reader 圖示，避免在沒有著作權或再發布授權時散布該素材。若要製作個人 APK，請只在自己擁有或獲得授權的素材下加入圖示。
 
 ## License
 
