@@ -9,3 +9,6 @@ build/
 # Android Studio Signing APK
 /app/debug/
 /app/release/
+
+# Local APK builds and device-specific release artifacts
+*.apk

@@ -3,6 +3,7 @@
     xmlns:tools="http://schemas.android.com/tools">
 
     <uses-permission android:name="android.permission.REQUEST_DELETE_PACKAGES" />
+    <uses-permission android:name="android.permission.WRITE_SETTINGS" />
     <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES"
         tools:ignore="QueryAllPackagesPermission" />
 
@@ -15,9 +16,9 @@
         android:theme="@android:style/Theme.DeviceDefault.NoActionBar">
 
         <activity
-            android:name=".NoLauncher"
+            android:name="com.saranomy.nolauncher.NoLauncher"
             android:clearTaskOnLaunch="true"
-            android:configChanges="uiMode"
+            android:configChanges="uiMode|orientation|screenSize|screenLayout"
             android:exported="true"
             android:launchMode="singleTask"
             android:stateNotNeeded="true"
@@ -32,7 +33,7 @@
         </activity>
 
         <receiver
-            android:name="AppChangeReceiver"
+            android:name="com.saranomy.nolauncher.AppChangeReceiver"
             android:enabled="true"
             android:exported="true">
             <intent-filter>
@@ -41,6 +42,34 @@
                 <data android:scheme="package" />
             </intent-filter>
         </receiver>
+
+        <service
+            android:name="com.saranomy.nolauncher.KeyRemapAccessibilityService"
+            android:description="@string/accessibility_service_description"
+            android:exported="true"
+            android:label="@string/accessibility_service_name"
+            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE">
+            <intent-filter>
+                <action android:name="android.accessibilityservice.AccessibilityService" />
+            </intent-filter>
+            <meta-data
+                android:name="android.accessibilityservice"
+                android:resource="@xml/key_remap_accessibility_service" />
+        </service>
+
+        <service
+            android:name="com.saranomy.nolauncher.HamLauncherInputMethodService"
+            android:directBootAware="true"
+            android:exported="true"
+            android:label="@string/input_method_name"
+            android:permission="android.permission.BIND_INPUT_METHOD">
+            <intent-filter>
+                <action android:name="android.view.InputMethod" />
+            </intent-filter>
+            <meta-data
+                android:name="android.view.im"
+                android:resource="@xml/input_method" />
+        </service>
 
     </application>
 </manifest>

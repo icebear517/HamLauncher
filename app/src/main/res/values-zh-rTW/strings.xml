@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">火腿啟動器</string>
+    <string name="search_by_name">搜尋 App</string>
+    <string name="refresh_screen">重整畫面</string>
+    <string name="toggle_orientation">切換螢幕方向</string>
+    <string name="orientation_permission_required">請允許 HamLauncher 修改系統設定，再按一次方向按鈕。</string>
+    <string name="previous_page">上一頁</string>
+    <string name="next_page">下一頁</string>
+    <string name="page_indicator">第 %1$d / %2$d 頁</string>
+    <string name="settings">設定</string>
+    <string name="title_hint">左上標題（可留白）</string>
+    <string name="hide_apps_description">勾選要從主畫面隱藏的 App。</string>
+    <string name="no_apps">找不到 App。</string>
+    <string name="done">完成</string>
+    <string name="accessibility_service_name">HamLauncher 按鍵控制</string>
+    <string name="accessibility_service_description">偵測指定硬體按鍵的長按，執行主畫面與最近使用的程式。</string>
+    <string name="key_controls">按鍵</string>
+    <string name="input_method_name">HamLauncher 按鍵輸入</string>
+</resources>
